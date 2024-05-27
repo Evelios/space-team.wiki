@@ -3,6 +3,7 @@ The event manager facilitates storing and triggering events created by different
 * `EventManager`
 
 ```py
-subscribe()
-unsubscribe()
+class EventManager:
+    def subscribe(self, event_type: Hashable, listener: Any, ) -> None:
+    def unsubscribe(self, event_type, listener) -> None:
 ```
