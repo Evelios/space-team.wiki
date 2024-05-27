@@ -6,6 +6,7 @@ This event manager follows the [Observer Design Pattern](https://refactoring.gur
 class EventManager:
     def subscribe(self, event_type: Hashable, listener: Any, ) -> None:
     def unsubscribe(self, event_type, listener) -> None:
+    def notify(self, event: Hashable, data: Any) -> None:
 ```
 
 * `EventManager`
