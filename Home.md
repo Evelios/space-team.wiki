@@ -2,7 +2,7 @@
 
 ## PyCharm Setup Documentation
 
-* (PyCharm Stubs and Type Hints)[https://www.jetbrains.com/help/pycharm/type-hinting-in-product.html#stub-type-hints]
+* [PyCharm Stubs and Type Hints](https://www.jetbrains.com/help/pycharm/type-hinting-in-product.html#stub-type-hints)
 
 # Hardware
 
